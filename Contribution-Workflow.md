@@ -1,4 +1,5 @@
-## Contribution Workflow
+This page describes the steps for making a contribution to MPCPy.
+
 1. Open a new [issue](https://github.com/lbl-srg/MPCPy/issues) and assign it to someone who can address it (which may be you).
 2. Make (checkout) a new branch from the master branch. Name this new branch according to the following convention: *issue#_briefDescription*.
 3. Implement changes on the new branch, documenting on the issue tracker as necessary.
